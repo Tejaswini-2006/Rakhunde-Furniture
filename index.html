@@ -1,336 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="mr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Rakhunde Furniture | राखुंडे फर्निचर – Wani</title>
-    <meta name="description"
-        content="Rakhunde Furniture, Wani: aluminium sliding windows, doors, glass and hardware. राखुंडे फर्निचर, वणी: अॅल्युमिनियम खिडक्या, दारे, काच, हार्डवेअर. WhatsApp वर ऑर्डर करा.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#4D0A14" />
+    <title>राखुंडे फर्निचर, अ‍ॅल्युमिनीयम अ‍ॅन्ड ग्लास हाऊस | वणी</title>
+    <meta
+      name="description"
+      content="राखुंडे फर्निचर, अ‍ॅल्युमिनीयम अ‍ॅन्ड ग्लास हाऊस — प्रो. विठ्ठल राखुंडे. जैन ले-आऊट, विवेकानंद महाविद्यालय समोर, वार्ड क्र. ६, वणी, जि. यवतमाळ. लाकडी फर्निचर, किचन, ऑफिस व केबिन वर्क, डोमल व अ‍ॅल्युमिनीयम खिडक्या, दारे आणि डिझाईन काच."
+    />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234D0A14'/%3E%3Crect x='5' y='5' width='54' height='54' rx='10' fill='none' stroke='%23E0AC28' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='28' font-family='serif' font-weight='bold' fill='%23F2CA52'%3ERF%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&family=Tiro+Devanagari+Marathi&display=swap"
+      rel="stylesheet"
+    />
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HardwareStore","name":"Rakhunde Furniture","alternateName":"राखुंडे फर्निचर","telephone":"+919511211410","address":{"@type":"PostalAddress","streetAddress":"Jain Layout, Brahmani Road, in front of Vivekanand High School","addressLocality":"Wani","addressCountry":"IN"},"employee":{"@type":"Person","name":"Vitthal Rakhunde"},"hasMap":"https://maps.app.goo.gl/BqgTaBzph6vG5dhbA"}
-</script>
-    <style>
-        :root {
-            --bg: #fffaf3;
-            --card: #fff;
-            --ink: #2a1f17;
-            --muted: #6b5b4e;
-            --brand: #8a4b1f;
-            --brand2: #5e3213;
-            --wa: #1faa59;
-            --line: #eadfd1
-        }
-
-        @media(prefers-color-scheme:dark) {
-            :root {
-                --bg: #1c1511;
-                --card: #271e18;
-                --ink: #f6ece2;
-                --muted: #c2b2a3;
-                --brand: #d98a4e;
-                --brand2: #f0b27f;
-                --line: #3d3027
-            }
-        }
-
-        * {
-            box-sizing: border-box
-        }
-
-        body {
-            margin: 0;
-            font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans Devanagari", Roboto, sans-serif;
-            background: var(--bg);
-            color: var(--ink);
-            line-height: 1.5
-        }
-
-        .wrap {
-            max-width: 1000px;
-            margin: auto;
-            padding: 0 16px
-        }
-
-        header {
-            position: sticky;
-            top: 0;
-            background: var(--bg);
-            border-bottom: 1px solid var(--line);
-            z-index: 5
-        }
-
-        header .wrap {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 10px 16px;
-            gap: 8px
-        }
-
-        .logo {
-            font-weight: 800;
-            font-size: 1.1rem;
-            color: var(--brand)
-        }
-
-        .hr {
-            display: flex;
-            gap: 8px;
-            align-items: center
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 10px 16px;
-            border-radius: 10px;
-            font-weight: 700;
-            text-decoration: none;
-            border: 0;
-            cursor: pointer;
-            font-size: .95rem
-        }
-
-        .wa {
-            background: var(--wa);
-            color: #fff
-        }
-
-        .call {
-            background: transparent;
-            color: var(--brand);
-            border: 2px solid var(--brand)
-        }
-
-        .lang {
-            padding: 8px 12px;
-            border-radius: 10px;
-            border: 2px solid var(--brand);
-            background: transparent;
-            color: var(--brand);
-            font-weight: 700;
-            cursor: pointer
-        }
-
-        .hero {
-            padding: 40px 0 24px
-        }
-
-        .hero h1 {
-            font-size: clamp(1.6rem, 6vw, 2.5rem);
-            margin: 0 0 8px;
-            line-height: 1.25
-        }
-
-        .hero p {
-            color: var(--muted);
-            margin: 0 0 18px;
-            max-width: 560px
-        }
-
-        .hero .btns {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap
-        }
-
-        h2 {
-            margin: 32px 0 12px
-        }
-
-        .tabs {
-            display: flex;
-            gap: 8px;
-            overflow-x: auto;
-            padding-bottom: 6px
-        }
-
-        .tab {
-            white-space: nowrap;
-            padding: 8px 14px;
-            border-radius: 999px;
-            border: 1px solid var(--line);
-            background: var(--card);
-            color: var(--ink);
-            cursor: pointer;
-            font-size: .9rem
-        }
-
-        .tab.on {
-            background: var(--brand);
-            color: #fff;
-            border-color: var(--brand)
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-            gap: 14px;
-            margin-top: 14px
-        }
-
-        .card {
-            background: var(--card);
-            border: 1px solid var(--line);
-            border-radius: 14px;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column
-        }
-
-        .ph {
-            height: 160px;
-            background: var(--line);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2.4rem;
-            overflow: hidden
-        }
-
-        .ph img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover
-        }
-
-        .card .b {
-            padding: 12px;
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-            flex: 1
-        }
-
-        .card h3 {
-            margin: 0;
-            font-size: 1.02rem
-        }
-
-        .spec {
-            color: var(--muted);
-            font-size: .88rem;
-            margin: 0
-        }
-
-        .price {
-            font-weight: 800;
-            color: var(--brand2)
-        }
-
-        .card .btn {
-            margin-top: auto;
-            text-align: center
-        }
-
-        .info {
-            background: var(--card);
-            border: 1px solid var(--line);
-            border-radius: 14px;
-            padding: 16px;
-            margin-bottom: 12px
-        }
-
-        .info p {
-            margin: 4px 0
-        }
-
-        footer {
-            text-align: center;
-            color: var(--muted);
-            padding: 28px 16px 90px;
-            font-size: .88rem
-        }
-
-        .float {
-            position: fixed;
-            right: 14px;
-            bottom: 14px;
-            background: var(--wa);
-            color: #fff;
-            border-radius: 999px;
-            padding: 13px 18px;
-            font-weight: 700;
-            text-decoration: none;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, .3)
-        }
-    </style>
-</head>
-
-<body>
-    <header>
-        <div class="wrap"><span class="logo" data-t="logo"></span>
-            <div class="hr"><button class="lang" id="langBtn"></button><a class="btn wa" id="hdrWa"
-                    href="#">WhatsApp</a></div>
-        </div>
-    </header>
-
-    <main class="wrap">
-        <section class="hero">
-            <h1 data-t="h1"></h1>
-            <p data-t="sub"></p>
-            <div class="btns"><a class="btn wa" id="heroWa" href="#" data-t="order"></a><a class="btn call"
-                    href="tel:+919511211410" data-t="call"></a></div>
-        </section>
-
-        <h2 data-t="prod"></h2>
-        <div class="tabs" id="tabs"></div>
-        <div class="grid" id="grid"></div>
-
-        <h2 data-t="visit"></h2>
-        <div class="info">
-            <p><strong data-t="logo"></strong> (<span data-t="owner"></span>)</p>
-            <p data-t="addr"></p>
-            <p><span data-t="phone"></span>: <a href="tel:+919511211410">9511211410</a></p>
-            <p style="margin-top:12px"><a class="btn call" href="https://maps.app.goo.gl/BqgTaBzph6vG5dhbA"
-                    target="_blank" rel="noopener" data-t="map"></a></p>
-        </div>
-    </main>
-    <footer data-t="foot"></footer>
-    <a class="float" id="floatWa" href="#" data-t="chat"></a>
-
-    <script>
-        const PHONE = "919511211410";
-        const T = {
-            en: { logo: "Rakhunde Furniture", h1: "Aluminium Windows, Doors, Glass & Hardware in Wani", sub: "Wooden doors, chemical doors, aluminium doors, sliding windows, glass and hardware. See the products and order on WhatsApp.", order: "Order on WhatsApp", call: "Call Now", prod: "Our Products", visit: "Visit Our Shop", owner: "Owner: Vitthal Rakhunde", addr: "Jain Layout, in front of Vivekanand High School, Brahmani Road, behind Balaji Hospital and Jeurkar Mall, Wani.", phone: "Phone / WhatsApp", map: "Open in Google Maps", foot: "© Rakhunde Furniture, Wani. All rights reserved.", chat: "Chat on WhatsApp", all: "All", Aluminium: "Aluminium", Doors: "Doors", Glass: "Glass", Hardware: "Hardware", hello: "Hello Rakhunde Furniture, I want to know about your products.", msg: (n, s) => `Hello Rakhunde Furniture, I want to order: ${n} (${s}). Please share details.`, lang: "मराठी" },
-            mr: { logo: "राखुंडे फर्निचर", h1: "वणीमध्ये अॅल्युमिनियम खिडक्या, दारे, काच आणि हार्डवेअर", sub: "लाकडी दारे, केमिकल दारे, अॅल्युमिनियम दारे, स्लायडिंग खिडक्या, काच आणि हार्डवेअर. वस्तू पाहा आणि WhatsApp वर ऑर्डर करा.", order: "WhatsApp वर ऑर्डर करा", call: "कॉल करा", prod: "आमची उत्पादने", visit: "आमच्या दुकानाला भेट द्या", owner: "मालक: विठ्ठल राखुंडे", addr: "जैन लेआउट, विवेकानंद हायस्कूलसमोर, ब्रह्मणी रोड, बालाजी हॉस्पिटल आणि जेऊरकर मॉलच्या मागे, वणी.", phone: "फोन / WhatsApp", map: "Google Maps मध्ये उघडा", foot: "© राखुंडे फर्निचर, वणी. सर्व हक्क राखीव.", chat: "WhatsApp वर चॅट करा", all: "सर्व", Aluminium: "अॅल्युमिनियम", Doors: "दारे", Glass: "काच", Hardware: "हार्डवेअर", hello: "नमस्कार राखुंडे फर्निचर, मला तुमच्या वस्तूंची माहिती हवी आहे.", msg: (n, s) => `नमस्कार राखुंडे फर्निचर, मला ही वस्तू ऑर्डर करायची आहे: ${n} (${s}). कृपया माहिती पाठवा.`, lang: "English" }
-        };
-        // ===== EDIT PRODUCTS HERE (photos go in "images" folder) =====
-        const POR = { en: "Price on request", mr: "किंमत विचारा" };
-        const PRODUCTS = [
-            { cat: "Aluminium", icon: "🪟", img: "images/aluminium-sliding-window.jpg", name: { en: "Aluminium Sliding Window", mr: "अॅल्युमिनियम स्लायडिंग खिडकी" }, spec: { en: "4 x 4 ft, black, 1 mm, 3 track", mr: "४ x ४ फूट, काळी, १ मिमी, ३ ट्रॅक" }, price: { en: "₹260", mr: "₹२६०" } },
-            { cat: "Aluminium", icon: "🚪", img: "images/aluminium-door.jpg", name: { en: "Aluminium Door", mr: "अॅल्युमिनियम दार" }, spec: { en: "Custom size and design", mr: "तुमच्या मापानुसार व डिझाईननुसार" }, price: POR },
-            { cat: "Doors", icon: "🚪", img: "images/chemical-door.jpg", name: { en: "Chemical Door", mr: "केमिकल दार" }, spec: { en: "Different designs and sizes", mr: "वेगवेगळ्या डिझाईन व मापात" }, price: { en: "₹2,300 – ₹4,000", mr: "₹२,३०० – ₹४,०००" } },
-            { cat: "Doors", icon: "🚪", img: "images/wooden-door.jpg", name: { en: "Wooden Door", mr: "लाकडी दार" }, spec: { en: "Different designs and sizes", mr: "वेगवेगळ्या डिझाईन व मापात" }, price: POR },
-            { cat: "Glass", icon: "🔲", img: "images/glass.jpg", name: { en: "Glass", mr: "काच" }, spec: { en: "Cut to your size", mr: "तुमच्या मापानुसार कापून" }, price: POR },
-            { cat: "Glass", icon: "✨", img: "images/designer-glass.jpg", name: { en: "Etching / Designer Glass", mr: "एचिंग / डिझायनर काच" }, spec: { en: "Different designs", mr: "वेगवेगळ्या डिझाईन" }, price: POR },
-            { cat: "Hardware", icon: "🔧", img: "images/hardware.jpg", name: { en: "Hardware", mr: "हार्डवेअर" }, spec: { en: "Locks, handles, hinges and more", mr: "कुलूप, हँडल, बिजागरी आणि बरेच काही" }, price: POR }
-        ];
-        // =============================================================
-        let L = "mr", cur = "All";
-        try { L = localStorage.getItem("lang") || "mr" } catch (e) { }
-        const wa = t => "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(t);
-        const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-        const cats = ["All", ...new Set(PRODUCTS.map(p => p.cat))];
-        function render() {
-            const t = T[L];
-            document.documentElement.lang = L;
-            document.title = L === "mr" ? "राखुंडे फर्निचर | Rakhunde Furniture – वणी" : "Rakhunde Furniture | राखुंडे फर्निचर – Wani";
-            document.querySelectorAll("[data-t]").forEach(e => e.textContent = t[e.dataset.t]);
-            document.getElementById("langBtn").textContent = t.lang;
-            ["hdrWa", "heroWa", "floatWa"].forEach(id => document.getElementById(id).href = wa(t.hello));
-            document.getElementById("tabs").innerHTML = cats.map(c => `<button class="tab ${c === cur ? "on" : ""}" data-c="${c}">${t[c === "All" ? "all" : c]}</button>`).join("");
-            document.getElementById("grid").innerHTML = PRODUCTS.filter(p => cur === "All" || p.cat === cur).map(p => {
-                const n = p.name[L], s = p.spec[L];
-                return `<div class="card"><div class="ph"><img src="${p.img}" alt="${esc(n)}" loading="lazy" onerror="this.replaceWith(document.createTextNode('${p.icon}'))"></div>
-  <div class="b"><h3>${esc(n)}</h3><p class="spec">${esc(s)}</p><div class="price">${esc(p.price[L])}</div>
-  <a class="btn wa" href="${wa(t.msg(n, s))}" target="_blank" rel="noopener">${t.order}</a></div></div>`
-            }).join("");
-        }
-        document.getElementById("tabs").addEventListener("click", e => { if (e.target.dataset.c) { cur = e.target.dataset.c; render() } });
-        document.getElementById("langBtn").onclick = () => { L = L === "mr" ? "en" : "mr"; try { localStorage.setItem("lang", L) } catch (e) { } render() };
-        render();
+      {
+        "@context": "https://schema.org",
+        "@type": "FurnitureStore",
+        "name": "Rakhunde Furniture, Aluminium & Glass House",
+        "alternateName": "राखुंडे फर्निचर, अ‍ॅल्युमिनीयम अ‍ॅन्ड ग्लास हाऊस",
+        "telephone": ["+919922603343", "+918308340431", "+919511211410"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jain Layout, opposite Vivekanand College, Ward No. 6",
+          "addressLocality": "Wani",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Vitthal Rakhunde"
+        },
+        "hasMap": "https://maps.app.goo.gl/BqgTaBzph6vG5dhbA"
+      }
     </script>
-</body>
-
+  </head>
+  <body class="bg-cream-100 text-ink-900 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
