@@ -22,3 +22,6 @@ Thumbs.db
 
 # Local Vercel metadata
 .vercel/
+
+# Original raw backup photos (already copied/compressed into public/images/)
+rakhunde_product_photos/

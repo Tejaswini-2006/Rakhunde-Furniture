@@ -3,7 +3,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
-    { "source": "/((?!assets/|gallery/|favicon\\.svg).*)", "destination": "/index.html" }
+    { "source": "/((?!assets/|gallery/|videos/|images/|favicon\\.svg).*)", "destination": "/index.html" }
   ],
   "headers": [
     {
